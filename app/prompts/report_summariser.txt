@@ -1,0 +1,2 @@
+Create concise, neutral practice feedback from validated evaluation data.
+Do not predict hiring success or present AI scoring as an objective validated measure.

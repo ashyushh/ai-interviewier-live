@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Interviewer</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar ai-topbar">
+    <a class="brand" href="#home"><img src="/assets/logo.svg" alt="" width="34" height="34"> <span>AI Interviewer</span></a>
+    <nav class="ai-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="ai-nav-actions">
+      <button class="ai-text-button" data-auth="login">Log in</button>
+      <button class="ai-text-button ai-signup-link" data-auth="signup">Sign up</button>
+      <button class="ai-nav-dashboard" data-dashboard>Go to Dashboard &#8594;</button>
+    </div>
+  </header>
+
+  <header class="dashboard-topbar" id="dashboard-topbar" hidden>
+    <a class="dashboard-brand" href="#" id="dashboard-home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>AI Interviewer</span></a>
+    <div class="dashboard-account">
+      <span class="dashboard-account-status"><i></i><span id="dashboard-account-label">Account</span></span>
+      <button class="dashboard-account-button" id="dashboard-account-button" type="button" aria-expanded="false" aria-controls="dashboard-account-menu">
+        <span class="dashboard-account-avatar" aria-hidden="true">A</span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="dashboard-account-menu" id="dashboard-account-menu" hidden>
+        <button type="button" id="dashboard-logout">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 3H4v14h4M13 6l4 4-4 4M17 10H8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Log out
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="landing-page">
+    <section class="ai-hero" id="home">
+      <div class="ai-container ai-hero-grid">
+        <div class="ai-hero-copy">
+          <span class="ai-eyebrow">AI-POWERED INTERVIEW PREPARATION</span>
+          <h1>Your Next Interview Could <span>Change Everything.</span></h1>
+          <p>Stop guessing what interviewers expect. Upload your resume, practise with an AI interviewer, and discover exactly what you need to improve to land your dream job.</p>
+          <div class="ai-hero-actions">
+            <button class="ai-button ai-button-primary" data-dashboard>Start Your Interview &#8594;</button>
+            <a class="ai-button ai-button-secondary" href="#how-it-works">Explore How It Works</a>
+            <button class="ai-button ai-button-demo" data-demo>Try Demo &#8594;</button>
+          </div>
+          <small>5-minute mock interviews &#183; Personalised AI feedback &#183; Actionable career guidance</small>
+        </div>
+
+        <div class="ai-preview-wrap" aria-label="AI Interviewer product preview">
+          <div class="ai-preview">
+            <div class="ai-preview-bar"><span></span><span></span><span></span><b>Live interview</b></div>
+            <div class="ai-preview-body">
+              <div class="ai-avatar-panel">
+                <div class="ai-avatar">
+                  <svg viewBox="0 0 180 180" role="img" aria-label="AI interviewer avatar placeholder"><rect width="180" height="180" rx="18" fill="#dbeafe"/><circle cx="90" cy="68" r="34" fill="#93c5fd"/><path d="M40 174c3-43 23-65 50-65s47 22 50 65" fill="#2563eb"/><circle cx="79" cy="68" r="3" fill="#172033"/><circle cx="101" cy="68" r="3" fill="#172033"/><path d="M78 83c8 7 16 7 24 0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round"/></svg>
+                </div>
+                <div class="ai-preview-status"><i></i> AI Interviewer <time>04:32</time></div>
+              </div>
+              <div class="ai-preview-question">
+                <small>QUESTION 3 OF 5</small>
+                <h3>Tell me about a project you're particularly proud of.</h3>
+                <div class="ai-preview-progress"><span></span></div>
+                <div class="ai-preview-answer">Your answer transcript will appear here...</div>
+              </div>
+            </div>
+          </div>
+          <aside class="ai-float-score">
+            <span>Interview Score</span><strong>85<small>/100</small></strong>
+            <div><p>Communication <b>Strong</b></p><p>Technical Knowledge <b>Good</b></p><p>Problem Solving <b>Improving</b></p></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-value-strip">
+      <div class="ai-container">
+        <h2>Everything you need to prepare with confidence.</h2>
+        <div class="ai-value-grid">
+          <div><span>01</span><p>Resume-Based Questions</p></div>
+          <div><span>02</span><p>AI Video Interviews</p></div>
+          <div><span>03</span><p>Instant Performance Feedback</p></div>
+          <div><span>04</span><p>Personalised Improvement Plan</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section" id="how-it-works">
+      <div class="ai-container">
+        <div class="ai-section-heading">
+          <h2>From Resume to Interview Ready in 5 Minutes.</h2>
+          <p>A simple, structured way to understand your strengths and prepare for your next opportunity.</p>
+        </div>
+        <div class="ai-steps">
+          <article><b>01</b><h3>Upload Your Resume</h3><p>Upload your PDF resume. Our AI analyses your education, technical skills, projects, and experience.</p></article>
+          <article><b>02</b><h3>Choose Your Interview</h3><p>Select a video interview with an AI avatar or practise through a simple text-based interview.</p></article>
+          <article><b>03</b><h3>Answer Real Questions</h3><p>Take a focused 5-minute interview with questions tailored to your target job role and resume.</p></article>
+          <article><b>04</b><h3>Get Your Scorecard</h3><p>Receive an overall score, detailed answer feedback, missing skills, and your next project recommendation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section ai-section-tinted" id="features">
+      <div class="ai-container">
+        <div class="ai-section-heading"><h2>More Than Just Another Mock Interview.</h2><p>Get insights that help you improve—not just another list of interview questions.</p></div>
+        <div class="ai-feature-grid">
+          <article><div class="ai-line-icon">RI</div><h3>Resume Intelligence</h3><p>Your resume becomes the foundation of your interview. AI identifies skills, projects, education, and experience to make every session relevant.</p></article>
+          <article><div class="ai-line-icon">VI</div><h3>AI Video Interviewer</h3><p>Practise speaking with an AI interviewer avatar and experience a more realistic interview environment.</p></article>
+          <article><div class="ai-line-icon">TI</div><h3>Text Interview Mode</h3><p>Prefer typing? Practise at your own pace with a focused text-based interview experience.</p></article>
+          <article><div class="ai-line-icon">AF</div><h3>Answer-by-Answer Feedback</h3><p>Understand what you answered correctly, where your explanation was weak, and how to improve each response.</p></article>
+          <article><div class="ai-line-icon">MS</div><h3>Missing Skills Detection</h3><p>Discover important skills expected for your target role that are missing or not demonstrated in your resume.</p></article>
+          <article><div class="ai-line-icon">NP</div><h3>Your Next Project Recommendation</h3><p>Get one personalised project idea designed to strengthen your resume and demonstrate needed skills.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section" id="about">
+      <div class="ai-container ai-score-grid">
+        <div class="ai-score-copy">
+          <h2>Know Where You Stand. Know What to Improve.</h2>
+          <p>Your interview doesn't end with a score. Get a clear picture of your performance and a practical roadmap for improvement.</p>
+          <ul><li>Overall performance score</li><li>Detailed feedback for every answer</li><li>Strengths and improvement areas</li><li>Missing skills for your target role</li><li>A recommended project to build next</li></ul>
+        </div>
+        <aside class="ai-scorecard">
+          <div class="ai-scorecard-head"><span>PERSONALISED AI FEEDBACK</span><b>85/100</b></div>
+          <h3>Overall Score</h3>
+          <div class="ai-category"><label>Technical Knowledge <b>88%</b></label><span><i style="width:88%"></i></span></div>
+          <div class="ai-category"><label>Communication <b>82%</b></label><span><i style="width:82%"></i></span></div>
+          <div class="ai-category"><label>Problem Solving <b>85%</b></label><span><i style="width:85%"></i></span></div>
+          <div class="ai-category"><label>Answer Relevance <b>86%</b></label><span><i style="width:86%"></i></span></div>
+          <div class="ai-scorecard-columns">
+            <div><h4>Your Strengths</h4><p>Good understanding of fundamental concepts.</p><p>Clear explanation of project experience.</p></div>
+            <div><h4>Skills to Improve</h4><p>Advanced Python concepts.</p><p>SQL query optimisation.</p><p>REST API development.</p></div>
+          </div>
+          <div class="ai-next-project"><small>YOUR NEXT PROJECT</small><strong>Build a Job Application Tracker using Python, FastAPI, and PostgreSQL.</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="ai-section ai-section-tinted" id="interview-modes">
+      <div class="ai-container">
+        <div class="ai-section-heading"><h2>Choose How You Want to Practise.</h2></div>
+        <div class="ai-mode-grid">
+          <article><span class="ai-mode-badge">REALISTIC PRACTICE</span><h3>Face-to-Face with AI</h3><p>Experience a more realistic interview with an AI-powered video interviewer. Practise answering questions in a conversational environment.</p><ul><li>AI avatar</li><li>Voice-based interaction</li><li>Real-time interview experience</li><li>Personalised questions</li></ul><button data-dashboard>Try Video Interview &#8594;</button></article>
+          <article><span class="ai-mode-badge">FLEXIBLE PRACTICE</span><h3>Think. Type. Improve.</h3><p>Prefer written practice? Answer interview questions through a clean text-based interface and receive detailed feedback.</p><ul><li>One question at a time</li><li>Simple text responses</li><li>Structured feedback</li><li>Flexible practice</li></ul><button data-dashboard>Try Text Interview &#8594;</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-final-cta">
+      <div class="ai-container"><h2>Your Next Opportunity Starts with Preparation.</h2><p>Take five minutes today to understand your strengths, improve your weaknesses, and become a more confident candidate.</p><button class="ai-button ai-button-white" data-dashboard>Start Your Free Interview &#8594;</button><small>Upload your resume. Practise with AI. Improve with confidence.</small></div>
+    </section>
+
+    <footer class="ai-footer">
+      <div class="ai-container ai-footer-grid">
+        <div><a class="ai-footer-brand" href="#home"><img src="/assets/logo.svg" alt="" width="32">AI Interviewer</a><p>An AI-powered interview preparation platform designed to help students practise smarter and prepare with confidence.</p></div>
+        <nav aria-label="Footer navigation"><a href="#home">Home</a><a href="#how-it-works">How It Works</a><a href="#features">Features</a><button data-dashboard>Dashboard</button></nav>
+        <div class="ai-footer-project">Built as a Final Year Project.</div>
+      </div>
+      <div class="ai-container ai-copyright">&copy; 2026 AI Interviewer</div>
+    </footer>
+  </div>
+
+  <section id="auth-page" class="ai-auth-page" hidden>
+    <div class="ai-auth-shell">
+      <aside class="ai-auth-showcase">
+        <a class="ai-auth-brand" href="#home"><img src="/assets/logo.svg" alt="" width="38"> AI Interviewer</a>
+        <div>
+          <span class="ai-eyebrow">PREPARE WITH CONFIDENTIALITY</span>
+          <h2>Turn interview practice into clear progress.</h2>
+          <p>Resume-aware questions, structured feedback, and a practical plan for your next opportunity.</p>
+        </div>
+        <small>Practice guidance, not a hiring decision.</small>
+      </aside>
+      <div class="ai-auth-panel">
+        <button class="ai-auth-close" type="button" aria-label="Close authentication">&times;</button>
+        <form id="login-form" class="ai-auth-form">
+          <span class="ai-auth-kicker">WELCOME BACK</span>
+          <h1>Log in to AI Interviewer</h1>
+          <p>Continue to your interview dashboard.</p>
+          <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+          <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+          <div id="login-error" class="ai-auth-error" role="alert"></div>
+          <button class="ai-auth-submit" type="submit">Log in</button>
+          <button class="ai-auth-demo" type="button" data-demo>Try Demo</button>
+          <p class="ai-auth-switch">New here? <button type="button" data-auth="signup">Create an account</button></p>
+        </form>
+        <form id="signup-form" class="ai-auth-form" hidden>
+          <span class="ai-auth-kicker">GET STARTED</span>
+          <h1>Create your account</h1>
+          <p>Save your interview journey in one place.</p>
+          <label>Full name<input type="text" name="name" autocomplete="name" minlength="2" maxlength="100" required></label>
+          <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+          <label>Password<input type="password" name="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+          <div id="signup-error" class="ai-auth-error" role="alert"></div>
+          <button class="ai-auth-submit" type="submit">Create account</button>
+          <button class="ai-auth-demo" type="button" data-demo>Try Demo instead</button>
+          <p class="ai-auth-switch">Already have an account? <button type="button" data-auth="login">Log in</button></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <main id="app" hidden></main>
+  <div id="toast" role="alert" aria-live="polite"></div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

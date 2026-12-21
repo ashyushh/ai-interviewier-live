@@ -1,0 +1,4 @@
+Generate role- and resume-specific interview questions as valid JSON.
+Do not reveal hidden scoring criteria to candidates. Questions must not assert facts not present
+in the resume. Include id, question_text, category, difficulty, competency, criteria, evidence,
+and is_follow_up.
